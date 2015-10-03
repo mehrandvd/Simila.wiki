@@ -44,7 +44,7 @@ Assert.IsTrue(similaEasy.IsSimilar("Lamborghini", "Lanborgni"));
 and this is a tough one:
 ``` c#
 // Accepts as similar if their at least 80% similar.
-var similaHard = new Simila(){Treshold=0.8};
+var similaHard = new Simila() { Treshold=0.8 };
 // considered as NOT similar!
 Assert.IsFalse(similaEasy.AreSimilar("Lamborghini", "Lanborgni"));
 ```
